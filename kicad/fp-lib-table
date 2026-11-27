@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "MC_Part_Footprint")(type "KiCad")(uri "${KIPRJMOD}/MC_Part_Footprint.pretty")(options "")(descr ""))
+)
