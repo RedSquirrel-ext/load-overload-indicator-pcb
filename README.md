@@ -2,7 +2,7 @@
 
 A battery-powered device that reads a load cell through an HX711 amplifier, takes a maximum-load setting as an input, and warns the driver when a vehicle is near or over its load limit. This was a three-person team project for ASU EGR 304, Spring 2025.
 
-> **My part:** [Mike to confirm: e.g. PCB schematic and layout, firmware]. Teammates' names are left out until they say it's OK.
+> **My part:** PCB design and PSoC 4 firmware
 
 <!-- TODO: add docs/img/board.jpg and a photo of the prototype -->
 
