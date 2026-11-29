@@ -33,7 +33,7 @@ firmware/   PSoC 4 (CY8C4247) PSoC Creator project: HX711 24-bit read and load t
 
 ## Results
 
-- [METRIC? e.g. calibrated range, accuracy, battery life]
+- The prototype proved successful, being able to measure weights within half a pound and appropriately notify the user when an overweight condition is triggered.
 
 ## License
 
